@@ -1,0 +1,10 @@
+{
+  "requests": 200,
+  "errors": 0,
+  "error_rate": 0.0,
+  "p50_ms": 7.589613500044834,
+  "p95_ms": 9.311158199943748,
+  "psi_normal": 0.002055442420965331,
+  "psi_simulated": 8.417742997677284,
+  "joint_coverage_sample": 0.005
+}

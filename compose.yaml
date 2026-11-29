@@ -1,0 +1,9 @@
+services:
+  api:
+    build: .
+    ports: ['8000:8000']
+    volumes: ['./runtime:/app/runtime']
+  prometheus:
+    image: prom/prometheus:v3.3.0
+    ports: ['9090:9090']
+    volumes: ['./deployment/prometheus.yml:/etc/prometheus/prometheus.yml:ro']

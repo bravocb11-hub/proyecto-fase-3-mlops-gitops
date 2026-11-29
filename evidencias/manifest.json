@@ -1,0 +1,29 @@
+{
+  "version": "20261128T033136696808Z",
+  "sha256": "e181c73a312f507f15d4dd702b4fead47c37a56dfe77075c1c26819c022b222f",
+  "dataset_sha256": "f187c090e59581c2bbf3aa1377c8db4dd647464ecf2ae51bf8966e42e0ed6bc0",
+  "selected": {
+    "queue": {
+      "target": "queue",
+      "candidate": "word_char",
+      "val_accuracy": 0.5261500787126115,
+      "val_f1_macro": 0.5290052657940698,
+      "train_seconds": 113.78385896099996,
+      "run_id": "b0ae9c191a444eefac03fcab4ecb106e"
+    },
+    "priority": {
+      "target": "priority",
+      "candidate": "word_char",
+      "val_accuracy": 0.5765261500787127,
+      "val_f1_macro": 0.5663203625010184,
+      "train_seconds": 45.34628566200007,
+      "run_id": "294d5efbe2e040a5b06c9182036d1292"
+    }
+  },
+  "thresholds": {
+    "queue": 0.6500000000000004,
+    "priority": 0.9500000000000006
+  },
+  "python": "3.13.16",
+  "sklearn": "1.6.1"
+}

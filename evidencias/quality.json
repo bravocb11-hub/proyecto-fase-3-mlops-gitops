@@ -1,0 +1,24 @@
+{
+  "raw_rows": 28587,
+  "usable_rows": 28587,
+  "excluded_rows": 0,
+  "dataset_sha256": "f187c090e59581c2bbf3aa1377c8db4dd647464ecf2ae51bf8966e42e0ed6bc0",
+  "file": "aa_dataset-tickets-multi-lang-5-2-50-version.csv",
+  "queue_counts": {
+    "Technical Support": 8362,
+    "Product Support": 5252,
+    "Customer Service": 4268,
+    "IT Support": 3433,
+    "Billing and Payments": 2788,
+    "Returns and Exchanges": 1437,
+    "Service Outages and Maintenance": 1148,
+    "Sales and Pre-Sales": 918,
+    "Human Resources": 576,
+    "General Inquiry": 405
+  },
+  "priority_counts": {
+    "medium": 11515,
+    "high": 11178,
+    "low": 5894
+  }
+}

@@ -1,0 +1,21 @@
+name: CI-CD simulated
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  validate-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python deployment/reconcile.py
+      - run: curl --fail http://localhost:8000/health
+      - if: always()
+        run: docker compose logs > deployment.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: deployment-evidence
+          path: deployment.log

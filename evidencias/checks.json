@@ -1,0 +1,7 @@
+{
+  "artifact_hash": true,
+  "reload_consistency": true,
+  "prediction_schema": true,
+  "invalid_input": true,
+  "no_overlap": true
+}
