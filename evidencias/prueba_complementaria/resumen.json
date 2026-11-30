@@ -1,0 +1,18 @@
+{
+  "version": "20261128T033136696808Z",
+  "requests": 100,
+  "success": 100,
+  "failed": 0,
+  "queue_accuracy_pct": 50.0,
+  "priority_accuracy_pct": 55.00000000000001,
+  "queue_confidence_pct": 43.316292730036665,
+  "priority_confidence_pct": 62.71496992142417,
+  "queue_accepted_pct": 12.0,
+  "priority_accepted_pct": 3.0,
+  "eligible_pct": 0.0,
+  "actual_human_review_pct": 100.0,
+  "actual_auto_pct": 0.0,
+  "eligible_joint_accuracy_pct": null,
+  "http_mean_ms": 70.92600599513389,
+  "http_p95_ms": 87.7547800017055
+}
