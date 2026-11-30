@@ -2,3 +2,11 @@ runtime/
 __pycache__/
 .pytest_cache/
 .venv/
+runtime/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+*.zip
+.env
+.env.*
